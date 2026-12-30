@@ -32,12 +32,13 @@
 
 ## 🚀 What I've built
 
-### At work *(private, because they hold real campus data)*
+### Campus systems *(private repositories)*
 
 | | Project | What it does |
 |:---:|---|---|
 | 📈 | **PDDIKTI Monitoring Dashboard** | Reconciles PDDIKTI and the campus system for 166 study programs. Every gap is visible and exportable to Excel. 160+ automated tests. <br>`React` `Node.js` `Express` `Vitest` |
 | 💬 | **WhatsApp Academic Chatbot** | Answers student questions from official documents, including scanned PDFs. Every AI answer is checked against its source, and unverified ones wait for admin review. <br>`Python` `Node.js` `SQLite` `LLM APIs` `OCR` |
+| 📝 | **Naskara** | Academic writing platform for students: a visual editor whose documents are rendered to LaTeX/PDF following official thesis guidelines. <br>`Next.js` `Python` `Docker` `LaTeX` |
 
 ### Open source
 
@@ -46,7 +47,6 @@
 | 🏦 | [**Indonesia Banking Analytics**](https://github.com/Azuredeer/indonesia-banking-analytics) | Joins Bank Indonesia, OJK and Yahoo Finance data into one Streamlit app for the Big 4 banks. <br>`Python` `BeautifulSoup` `Streamlit` |
 | 🛒 | [**Brazilian E-Commerce Analytics**](https://github.com/Azuredeer/project-analysis--brazilian-ecommerce-public) | ~100K Olist orders: ETL, RFM + K-Means segmentation, review NLP, and a delivery-delay model (ROC-AUC 0.753). <br>`Pandas` `Scikit-learn` `Streamlit` |
 | ⛏️ | [**Indonesian Coal Stocks**](https://github.com/Azuredeer/analysis-stock) | 7 IDX coal stocks: clustering, risk metrics, and an LSTM price forecast (test MAPE 3.16%). <br>`TensorFlow` `Prophet` `QuantStats` |
-| 📝 | [**Naskara**](https://github.com/Azuredeer/naskara) | Academic writing platform: a visual editor whose documents are rendered to LaTeX/PDF following official thesis guidelines. <br>`Next.js` `Python` `Docker` `LaTeX` |
 | 🌍 | [**SDGs Clustering**](https://github.com/Azuredeer/SDG_Indonesia) | SDG Index 2000-2022 for 166 countries, clustered with K-Means and mapped with GeoPandas. <br>`Scikit-learn` `GeoPandas` |
 
 ## 🛠️ Tech stack
